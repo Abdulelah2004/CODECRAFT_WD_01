@@ -1,0 +1,72 @@
+/* Reset */
+body, ul {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* Navigation Bar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #222;
+  padding: 15px 0;
+  transition: background 0.3s ease;
+  z-index: 1000;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #f1f1f1;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 5px 10px;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00ffcc;
+  border-bottom: 2px solid #00ffcc;
+}
+
+/* Sections for scrolling */
+section {
+  height: 100vh;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+#home {
+  background: #111;
+  color: #fff;
+}
+#about {
+  background: #1e1e1e;
+  color: #fff;
+}
+#services {
+  background: #2a2a2a;
+  color: #fff;
+}
+#contact {
+  background: #333;
+  color: #fff;
+}
+
+/* Scrolled navbar style */
+.scrolled {
+  background: #00ffcc !important;
+}
+.scrolled ul li a {
+  color: #121212;
+}
